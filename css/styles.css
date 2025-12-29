@@ -1,0 +1,197 @@
+@charset "UTF-8";
+/*
+* Custom Professional Portfolio Theme for Piyush Malviya
+* Based on Start Bootstrap Freelancer
+*/
+
+:root {
+  /* Modern Professional Palette */
+  --bs-primary: #2c3e50;       /* Deep Charcoal */
+  --bs-secondary: #34495e;     /* Slate */
+  --bs-accent: #3498db;        /* Tech Blue */
+  --bs-success: #1abc9c;       /* Mint Tech */
+  
+  --bs-white: #ffffff;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+
+  --bs-font-sans-serif: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bs-body-font-family: var(--bs-font-sans-serif);
+  --bs-body-font-size: 1.1rem;
+  --bs-body-line-height: 1.6;
+}
+
+/* Smooth Scrolling */
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--bs-body-font-family);
+  font-size: var(--bs-body-font-size);
+  color: #333;
+  background-color: var(--bs-white);
+}
+
+/* Navbar Customization */
+#mainNav {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  transition: padding-top 0.3s, padding-bottom 0.3s;
+  background-color: var(--bs-primary) !important;
+}
+
+#mainNav .navbar-brand {
+  color: var(--bs-white);
+  letter-spacing: 0.1rem;
+}
+
+#mainNav .navbar-nav li.nav-item a.nav-link {
+  color: var(--bs-white);
+}
+
+#mainNav .navbar-nav li.nav-item a.nav-link:hover {
+  color: var(--bs-success);
+}
+
+/* Masthead (Hero Section) */
+header.masthead {
+  padding-top: calc(6rem + 74px);
+  padding-bottom: 6rem;
+  background: linear-gradient(135deg, #2c3e50 0%, #000000 100%) !important;
+}
+
+header.masthead .masthead-heading {
+  font-size: 2.75rem;
+  line-height: 2.75rem;
+  letter-spacing: 0.05rem;
+}
+
+header.masthead .masthead-subheading {
+  font-size: 1.25rem;
+  font-weight: 300;
+  margin-top: 1.5rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Portfolio Grid Improvements */
+.portfolio .portfolio-item {
+  cursor: pointer;
+  position: relative;
+  display: block;
+  max-width: 25rem;
+  margin: 0 auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio .portfolio-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio .portfolio-item .portfolio-item-caption {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: all 0.2s ease-in-out;
+  opacity: 0;
+  background-color: rgba(26, 188, 156, 0.9); /* Success color with alpha */
+}
+
+.portfolio .portfolio-item:hover .portfolio-item-caption {
+  opacity: 1;
+}
+
+/* Divider Styling */
+.divider-custom {
+  margin: 1.25rem 0 1.5rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.divider-custom .divider-custom-line {
+  width: 100%;
+  max-width: 7rem;
+  height: 0.25rem;
+  background-color: var(--bs-secondary);
+  border-radius: 1rem;
+}
+
+.divider-custom .divider-custom-icon {
+  color: var(--bs-secondary);
+  font-size: 2rem;
+  margin: 0 1rem;
+}
+
+.divider-light .divider-custom-line {
+  background-color: var(--bs-white) !important;
+}
+
+.divider-light .divider-custom-icon {
+  color: var(--bs-white) !important;
+}
+
+/* Section Headings */
+.page-section-heading {
+  font-size: 2.25rem;
+  line-height: 2rem;
+}
+
+/* About Section Enhancements */
+#about {
+  background-color: var(--bs-success) !important;
+}
+
+.lead {
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* Contact & Buttons */
+.btn-primary {
+  background-color: var(--bs-success);
+  border-color: var(--bs-success);
+  padding: 0.8rem 2rem;
+  font-weight: 700;
+  border-radius: 0.5rem;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #16a085;
+  transform: scale(1.05);
+}
+
+/* Footer */
+.footer {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: var(--bs-primary);
+  color: var(--bs-white);
+}
+
+.copyright {
+  background-color: #1a252f;
+}
+
+/* Responsive Adjustments */
+@media (min-width: 992px) {
+  header.masthead {
+    padding-top: calc(12rem + 104px);
+    padding-bottom: 12rem;
+  }
+  header.masthead .masthead-heading {
+    font-size: 4rem;
+    line-height: 3.5rem;
+  }
+}
